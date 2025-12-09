@@ -55,7 +55,7 @@ while True:
 
     else:
         print("Voici le coup de l'ordinateur :")
-        time.sleep(2)
+        time.sleep(1)
         coup_ordinateur()
 
     if (tableau_de_jeu[0] == tableau_de_jeu[1] == tableau_de_jeu[2] != case_vide or
